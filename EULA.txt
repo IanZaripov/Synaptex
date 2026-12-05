@@ -1,0 +1,62 @@
+SYNAPTEX
+END-USER LICENSE AGREEMENT (EULA)
+
+Version 1.0
+
+Copyright (c) 2026 Ian Zaripov.
+All rights reserved.
+
+1. LICENSE GRANT
+
+Synaptex is proprietary software.
+
+You are granted a limited, non-exclusive, non-transferable license to install and use the current free release of Synaptex for personal, non-commercial purposes.
+
+2. RESTRICTIONS
+
+Except as permitted by applicable law or separate third-party licenses, you may not:
+
+- Sell, sublicense, or commercially distribute the Software.
+- Redistribute the Software without prior written permission.
+- Modify, decompile, disassemble, or reverse engineer the proprietary portions of the Software.
+- Remove or alter copyright or proprietary notices.
+
+3. OWNERSHIP
+
+The Software is licensed, not sold.
+
+All intellectual property rights in the proprietary portions of Synaptex remain with the copyright holder.
+
+4. FUTURE RELEASES
+
+Future versions, additional features, and services may be distributed under different licensing or pricing terms.
+
+5. THIRD-PARTY COMPONENTS
+
+Synaptex incorporates third-party software distributed under separate licenses.
+
+These components remain subject to their respective license terms, as described in THIRD_PARTY_NOTICES.txt and any accompanying license files.
+
+Nothing in this agreement restricts rights granted under those third-party licenses.
+
+6. PREVIOUS RELEASES
+
+Nothing in this agreement revokes rights previously granted under the MIT License for earlier versions of Synaptex.
+
+7. DISCLAIMER OF WARRANTY
+
+To the extent permitted by applicable law, the Software is provided "AS IS", without warranties of any kind, express or implied.
+
+8. LIMITATION OF LIABILITY
+
+To the extent permitted by applicable law, the copyright holder shall not be liable for damages arising from the use of, or inability to use, the Software.
+
+Nothing in this agreement excludes or limits liability or consumer rights that cannot lawfully be excluded or limited.
+
+9. CONTACT
+
+For licensing inquiries, please contact the developer through:
+
+https://github.com/IanZaripov
+
+END OF AGREEMENT
